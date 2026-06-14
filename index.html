@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meesho Smart Store</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+
+    <nav>
+
+        <div class="logo">
+            🛍️ Meesho Smart
+        </div>
+
+
+        <ul class="menu">
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#">Fashion</a></li>
+
+            <li><a href="#">Deals</a></li>
+
+            <li><a href="#">Orders</a></li>
+
+            <li><a href="#">Profile</a></li>
+
+        </ul>
+
+
+    </nav>
+
+
+    <section class="hero">
+
+        <h1>
+            Shop The
+        </h1>
+
+
+        <p>
+            Premium fashion, gadgets & accessories at unbelievable prices.
+        </p>
+
+
+        <div class="search">
+
+            <input type="text" placeholder="Search for products...">
+
+
+            <button>
+                🔍 Search
+            </button>
+
+
+        </div>
+
+
+
+        <div class="offers">
+
+
+            <div class="offer">
+                🎁 Flat 50% OFF
+                <p>On premium fashion</p>
+            </div>
+
+
+            <div class="offer">
+                🚚 Free Delivery
+                <p>On orders above ₹499</p>
+            </div>
+
+
+            <div class="offer">
+                💳 Extra Cashback
+                <p>Get up to 20% cashback</p>
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <section class="fashion">
+
+        <h1>
+            🔥 Trending Collection
+        </h1>
+
+
+        <div class="products">
+
+
+
+            <div class="product">
+
+
+                <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600" alt="Women Dress">
+
+
+                <h3>
+                    Luxury Women Dress
+                </h3>
+
+
+                <p>
+                    ₹999 ⭐ 4.8
+                </p>
+
+
+                <button onclick="addCart()">
+                    🛒 Add To Cart
+                </button>
+
+
+            </div>
+
+
+
+            <div class="product">
+
+
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="Men Jacket">
+
+
+                <h3>
+                    Premium Men Jacket
+                </h3>
+
+
+                <p>
+                    ₹1499 ⭐ 4.9
+                </p>
+
+
+                <button onclick="addCart()">
+                    🛒 Add To Cart
+                </button>
+
+
+            </div>
+
+
+            <div class="product">
+
+
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Sneakers">
+
+
+                <h3>
+                    Sport Sneakers
+                </h3>
+
+
+                <p>
+                    ₹1999 ⭐ 4.7
+                </p>
+
+
+                <button onclick="addCart()">
+                    🛒 Add To Cart
+                </button>
+
+
+            </div>
+
+
+
+            <div class="product">
+
+
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Smart Watch">
+
+
+                <h3>
+                    Smart Watch Pro
+                </h3>
+
+
+                <p>
+                    ₹2499 ⭐ 4.9
+                </p>
+
+
+                <button onclick="addCart()">
+                    🛒 Add To Cart
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <section class="deals">
+
+        <h1>
+            🔥 Mega Deals Zone
+        </h1>
+
+        <div class="deal-container">
+
+
+            <div class="flash-sale">
+
+                <h2>
+                    ⚡ Flash Sale
+                </h2>
+
+                <p>
+                    Offer Ends In:
+                </p>
+
+
+                <div id="timer">
+
+                    01 : 00 : 00
+
+                </div>
+
+
+                <button>
+                    Shop Now
+                </button>
+
+
+            </div>
+
+
+
+            <div class="coupon">
+
+                <h2>
+                    🎫 EXTRA30
+                </h2>
+
+
+                <p>
+                    Get Extra 30% OFF on your first order
+                </p>
+
+
+            </div>
+
+
+
+            <div class="coupon">
+
+                <h2>
+                    💥 BUY 1 GET 1
+                </h2>
+
+
+                <p>
+                    Limited time festival offer available
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <section class="delivery">
+
+
+        <h1>
+            🚚 Smart Delivery Tracker
+        </h1>
+
+
+        <div class="truck">
+            🚚
+        </div>
+
+
+
+        <div class="tracking">
+
+
+            <div class="status">
+                📦 Order Packed
+            </div>
+
+
+            <div class="status">
+                🚚 Out For Delivery
+            </div>
+
+
+            <div class="status">
+                🏠 Delivered Successfully
+            </div>
+
+
+        </div>
+
+
+        <div class="map">
+
+            🗺️ Live Delivery Route Activated
+
+        </div>
+
+
+    </section>
+
+
+
+    <section class="assistant">
+
+
+        <h1>
+            🤖 AI Shopping Assistant
+        </h1>
+
+
+        <div class="robot" onclick="talkAI()">
+
+            🤖
+
+        </div>
+
+
+
+        <div id="aiMessage">
+
+            Hello Shopper! Click me for smart recommendations.
+
+        </div>
+
+
+
+        <div class="ai-features">
+
+
+            <div class="ai-card">
+
+                🎯 Personalized Suggestions
+
+                <p>
+                    Products selected based on your interests.
+                </p>
+
+            </div>
+
+
+            <div class="ai-card">
+
+                💰 Best Price Alerts
+
+                <p>
+                    Never miss a discount or special offer.
+                </p>
+
+            </div>
+
+
+            <div class="ai-card">
+
+                ⭐ Top Rated Products
+
+                <p>
+                    Discover the highest rated products.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+    <section class="reviews">
+
+
+        <h1>
+            ⭐ Happy Customers
+        </h1>
+
+
+
+        <div class="review-box">
+
+
+            <div class="review">
+
+
+                👩 Priya
+
+
+                <p>
+                    ★★★★★ Amazing quality and very fast delivery.
+                </p>
+
+
+            </div>
+
+
+
+            <div class="review">
+
+
+                👨 Rahul
+
+
+                <p>
+                    ★★★★★ Best shopping experience with great offers.
+                </p>
+
+
+            </div>
+
+
+
+            <div class="review">
+
+
+                👩 Anjali
+
+
+                <p>
+                    ★★★★★ Stylish products at affordable prices.
+                </p>
+
+
+            </div>
+
+
+
+        </div>
+
+
+        <div class="membership">
+
+
+            <h2>
+                💎 Premium Membership
+            </h2>
+
+
+            <p>
+                Unlock exclusive deals, early access sales, and premium rewards.
+            </p>
+
+
+
+            <button id="premiumBtn">
+
+                Join Premium
+
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+    <footer>
+
+
+        <h2>
+            🛍️ Meesho Smart Store
+        </h2>
+
+
+        <p>
+            Shopping made smarter with AI and futuristic technology.
+        </p>
+
+
+        <p>
+            © 2026 All Rights Reserved.
+        </p>
+
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

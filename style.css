@@ -1,0 +1,668 @@
+/* =========================
+       GLOBAL SETTINGS
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body{
+    background: linear-gradient(135deg, #050816, #0b1026);
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+          NAVBAR
+========================= */
+
+nav{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(5, 10, 25, 0.85);
+    backdrop-filter: blur(15px);
+    z-index: 1000;
+    box-shadow: 0 0 25px #00f7ff;
+}
+
+.logo{
+    font-size: 30px;
+    font-weight: 700;
+    color: #00f7ff;
+    text-shadow: 0 0 15px #00f7ff;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+}
+
+.menu li{
+    margin-left: 25px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: .4s;
+}
+
+.menu a:hover{
+    color: #00f7ff;
+    text-shadow: 0 0 15px cyan;
+}
+
+
+/* =========================
+        COMMON SECTION
+========================= */
+
+section{
+    min-height: 100vh;
+    padding: 120px 8% 60px;
+    text-align: center;
+}
+
+h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #00f7ff;
+    text-shadow: 0 0 20px cyan;
+}
+
+
+/* =========================
+        HERO SECTION
+========================= */
+
+.hero h1{
+    font-size: 65px;
+}
+
+.hero p{
+    font-size: 20px;
+    color: #b6d4ff;
+    margin-bottom: 35px;
+}
+
+
+/* Search Bar */
+
+.search{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 45px;
+}
+
+.search input{
+    width: 380px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: rgba(255,255,255,.1);
+    color: white;
+    outline: none;
+    box-shadow: 0 0 15px cyan;
+}
+
+
+/* =========================
+          BUTTONS
+========================= */
+
+button{
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg,#0066ff,#00f7ff);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .5s;
+    box-shadow: 0 0 20px cyan;
+}
+
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 35px #00f7ff;
+}
+
+
+/* =========================
+          OFFERS
+========================= */
+
+.offers{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.offer{
+    width: 250px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(12px);
+    border: 1px solid cyan;
+    box-shadow: 0 0 25px rgba(0,255,255,.5);
+    animation: float 3s infinite;
+}
+
+@keyframes float{
+    50%{
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =========================
+      PRODUCT SECTION
+========================= */
+
+.products{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product{
+    width: 260px;
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid #00f7ff;
+    box-shadow: 0 0 25px rgba(0,247,255,.5);
+    transition: .5s;
+}
+
+.product:hover{
+    transform: translateY(-15px) rotateY(10deg);
+    box-shadow: 0 0 40px cyan;
+}
+
+.product img{
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product:hover img{
+    transform: scale(1.1);
+}
+
+.product h3{
+    margin: 15px 0;
+}
+
+.product p{
+    color: #b6d4ff;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+       DEALS SECTION
+========================= */
+
+.deals{
+    background: rgba(0,0,0,.25);
+}
+
+.deal-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.flash-sale,
+.coupon{
+    width: 280px;
+    padding: 30px;
+    border-radius: 25px;
+    background: rgba(255,255,255,.08);
+    border: 1px solid #00f7ff;
+    box-shadow: 0 0 25px cyan;
+    transition: .5s;
+}
+
+.flash-sale:hover,
+.coupon:hover{
+    transform: scale(1.08);
+}
+
+#timer{
+    font-size: 28px;
+    color: #ffdd00;
+    margin: 20px 0;
+}
+
+/* =========================
+     DELIVERY SECTION
+========================= */
+
+.delivery{
+    background: linear-gradient(
+        135deg,
+        #081220,
+        #020617
+    );
+}
+
+
+.truck{
+    font-size: 100px;
+    margin: 40px;
+    animation: drive 6s linear infinite;
+    filter: drop-shadow(0 0 20px #00f7ff);
+}
+
+
+@keyframes drive{
+
+    0%{
+        transform: translateX(-500px);
+    }
+
+    100%{
+        transform: translateX(500px);
+    }
+
+}
+
+
+.tracking{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+
+.status,
+.map{
+
+    width:230px;
+    padding:25px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid #00f7ff;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 0 20px #00f7ff;
+
+    transition:.5s;
+}
+
+
+.status:hover,
+.map:hover{
+
+    transform:
+    translateY(-15px);
+
+    box-shadow:
+    0 0 35px cyan;
+
+}
+
+
+
+/* =========================
+    AI ASSISTANT SECTION
+========================= */
+
+
+.assistant{
+
+    background:
+    linear-gradient(
+        135deg,
+        #0f172a,
+        #020617
+    );
+
+}
+
+
+.robot{
+
+    font-size:150px;
+
+    cursor:pointer;
+
+    animation:
+    robotFloat 2s infinite;
+
+    filter:
+    drop-shadow(0 0 25px #ff00ff);
+
+}
+
+
+@keyframes robotFloat{
+
+    50%{
+
+        transform:
+        translateY(-20px);
+
+    }
+
+}
+
+
+#aiMessage{
+
+    width:60%;
+
+    margin:30px auto;
+
+    padding:25px;
+
+    background:
+    rgba(255,255,255,.1);
+
+    backdrop-filter:
+    blur(15px);
+
+    border-radius:25px;
+
+    border:1px solid #ff00ff;
+
+    box-shadow:
+    0 0 25px #ff00ff;
+
+}
+
+
+
+.ai-features{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.ai-card{
+
+    width:250px;
+
+    padding:25px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    border:
+    1px solid #ff00ff;
+
+    box-shadow:
+    0 0 20px #ff00ff;
+
+    transition:.5s;
+
+}
+
+
+.ai-card:hover{
+
+    transform:
+    rotateY(15deg)
+    scale(1.05);
+
+}
+
+
+
+/* =========================
+     REVIEW SECTION
+========================= */
+
+
+.review-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.review{
+
+    width:250px;
+
+    padding:25px;
+
+    background:
+    rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    border:
+    1px solid #00ff99;
+
+    box-shadow:
+    0 0 20px #00ff99;
+
+    transition:.5s;
+
+}
+
+
+.review:hover{
+
+    transform:
+    translateY(-15px);
+
+}
+
+
+
+/* =========================
+    MEMBERSHIP CARD
+========================= */
+
+
+.membership{
+
+    width:80%;
+
+    margin:50px auto;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+        45deg,
+        #ff0080,
+        #7b00ff
+    );
+
+    box-shadow:
+    0 0 35px #ff00ff;
+
+}
+
+
+.membership h2{
+
+    font-size:35px;
+
+    margin-bottom:20px;
+
+}
+
+
+.membership p{
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* =========================
+        FOOTER
+========================= */
+
+
+footer{
+
+    background:#000814;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-top:
+    2px solid #00f7ff;
+
+}
+
+
+footer h2{
+
+    color:#00f7ff;
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 20px cyan;
+
+}
+
+
+
+/* =========================
+       RESPONSIVE DESIGN
+========================= */
+
+
+@media(max-width:768px){
+
+
+    nav{
+
+        flex-direction:column;
+
+        padding:15px;
+
+    }
+
+
+    .menu{
+
+        margin-top:15px;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+
+    .menu li{
+
+        margin:8px;
+
+    }
+
+
+    h1{
+
+        font-size:35px;
+
+    }
+
+
+    .hero h1{
+
+        font-size:45px;
+
+    }
+
+
+    .search{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+    .search input{
+
+        width:90%;
+
+    }
+
+
+    #aiMessage{
+
+        width:90%;
+
+    }
+
+
+    .robot{
+
+        font-size:100px;
+
+    }
+
+
+    .truck{
+
+        font-size:70px;
+
+    }
+
+
+    .membership{
+
+        width:95%;
+
+        padding:25px;
+
+    }
+
+
+}
